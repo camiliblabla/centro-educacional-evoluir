@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123f78">
+  <title>Centro Educacional Evoluir</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #25344a;
+      background: #f5f7fb;
+    }
+
+    header {
+      background: #123f78;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 25px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 16px 10px;
+      background: white;
+    }
+
+    nav a {
+      color: #123f78;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #123f78, #246bb0);
+      color: white;
+      text-align: center;
+      padding: 75px 22px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      line-height: 1.6;
+      max-width: 550px;
+      margin: auto;
+    }
+
+    .button {
+      display: inline-block;
+      background: #f5c928;
+      color: #173c69;
+      padding: 15px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 25px;
+    }
+
+    section {
+      padding: 45px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #123f78;
+      margin-bottom: 15px;
+      font-size: 25px;
+    }
+
+    section p {
+      line-height: 1.7;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      max-width: 700px;
+      margin: 25px auto 0;
+    }
+
+    .course {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      border-top: 5px solid #e33b3b;
+      box-shadow: 0 3px 12px #00000010;
+    }
+
+    .course h3 {
+      color: #123f78;
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      background: #eaf0f8;
+    }
+
+    footer {
+      background: #123f78;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    @media (min-width: 650px) {
+      .courses {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero h2 {
+        font-size: 43px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>EVOLUIR</h1>
+    <p>CENTRO EDUCACIONAL</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main>
+    <div class="hero" id="inicio">
+      <h2>Seu futuro começa aqui!</h2>
+      <p>
+        A educação abre portas para novas oportunidades.
+        Conheça o projeto Centro Educacional Evoluir.
+      </p>
+      <a href="#cursos" class="button">
+        CONHEÇA NOSSA PROPOSTA
+      </a>
+    </div>
+
+    <section id="sobre">
+      <h2>Sobre o Evoluir</h2>
+      <p>
+        Um projeto educacional pensado para apresentar
+        oportunidades de aprendizagem e novos caminhos
+        para o futuro.
+      </p>
+    </section>
+
+    <section id="cursos">
+      <h2>Modalidades de ensino</h2>
+      <p>Conheça as modalidades previstas no projeto.</p>
+
+      <div class="courses">
+        <div class="course">
+          <h3>Ensino Fundamental</h3>
+          <p>
+            Informações sobre a proposta de Educação
+            de Jovens e Adultos.
+          </p>
+        </div>
+
+        <div class="course">
+          <h3>Ensino Médio</h3>
+          <p>
+            Informações sobre a proposta de Educação
+            de Jovens e Adultos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <h2>Entre em contato</h2>
+      <p>
+        Em breve, disponibilizaremos nossos canais
+        oficiais de atendimento.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Centro Educacional Evoluir</p>
+    <p>Educação que transforma futuros.</p>
+    <p>© 2026 - Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
